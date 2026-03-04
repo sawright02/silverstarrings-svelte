@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create svelte@latest . -- --template skeleton --types none --no-prettier --no-eslint --no-playwright --no-vitest)",
+      "Bash(npx sv create . --template minimal --no-add-ons --no-install)",
+      "Bash(npx sv:*)",
+      "Bash(printf \"yes\\\\n\")",
+      "Bash(# Check if there''s an uploaded logo image in common locations ls ~/Downloads/)",
+      "Bash(npm run build)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s http://localhost:5173/)"
+    ]
+  }
+}

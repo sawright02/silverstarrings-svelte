@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Cream background -->
+  <rect width="400" height="400" fill="#F5F0E8"/>
+
+  <!-- EST 2026 -->
+  <text x="200" y="72" font-family="Jost, sans-serif" font-size="16" font-weight="500"
+        letter-spacing="6" text-anchor="middle" fill="#8A9B52">EST 2026</text>
+
+  <!-- SILVER -->
+  <text x="200" y="148" font-family="'Cormorant Garamond', Georgia, serif" font-size="72"
+        font-weight="700" letter-spacing="8" text-anchor="middle" fill="#8A9B52">SILVER</text>
+
+  <!-- Rounded square border emblem -->
+  <rect x="153" y="158" width="94" height="94" rx="16" ry="16"
+        fill="none" stroke="#8B1F26" stroke-width="4"/>
+
+  <!-- 8-point star inside square -->
+  <path d="M200,169 L205.5,183.5 L221,178.5 L213.5,192 L228,200 L213.5,208 L221,221.5 L205.5,216.5 L200,231 L194.5,216.5 L179,221.5 L186.5,208 L172,200 L186.5,192 L179,178.5 L194.5,183.5 Z"
+        fill="#8B1F26"/>
+
+  <!-- Center oval -->
+  <ellipse cx="200" cy="200" rx="9" ry="13" fill="#F5F0E8"/>
+
+  <!-- STAR -->
+  <text x="200" y="308" font-family="'Cormorant Garamond', Georgia, serif" font-size="80"
+        font-weight="700" letter-spacing="12" text-anchor="middle" fill="#8A9B52">STAR</text>
+
+  <!-- RING CO -->
+  <text x="200" y="346" font-family="Jost, sans-serif" font-size="16" font-weight="500"
+        letter-spacing="8" text-anchor="middle" fill="#8A9B52">RING CO</text>
+</svg>
